@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-music-long-0741-0760",
+  "kind": "music_long",
+  "mode": "child",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-music-long-0741-0760/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-music-long-0741-0760/",
+  "status": "ready"
+}
